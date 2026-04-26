@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #3B82F6;
+  --color-brand-success: #10B981;
+  --color-brand-info: #58A6FF;
+  --color-bg-main: #0A0C10;
+  --color-bg-nav: #161B22;
+  --color-bg-sidebar: #0D1117;
+  --color-bg-card: #161B22;
+  --color-border-dim: #30363D;
+  --color-border-subtle: #21262D;
+  --color-text-primary: #E2E8F0;
+  --color-text-secondary: #8B949E;
+  --color-text-value: #F8FAFC;
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.mono {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.status-pill {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10B981;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #10B981;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #10B981;
+}
+
+.card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-dim);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}

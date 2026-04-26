@@ -1,0 +1,6 @@
+{
+  "name": "ArbiTrade Bot",
+  "description": "Professional crypto cross-exchange arbitrage platform with real-time detection, execution engine integration, and integrated wallet system with Paystack payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Crypto Arbitrage", "Wallet Management", "Paystack Integration", "Real-time Monitoring"]
+}
